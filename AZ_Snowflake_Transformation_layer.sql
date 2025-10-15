@@ -148,4 +148,6 @@ FROM Cte_stopped_trial A
 INNER JOIN Cte_total_cnt B
     ON A.id = B.id;
 
+-- ==
+
 
